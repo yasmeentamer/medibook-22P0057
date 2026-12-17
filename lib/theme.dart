@@ -10,9 +10,6 @@ const TextStyle kNameStyle = TextStyle(fontSize: 16, fontWeight: FontWeight.bold
 const TextStyle kSecondaryStyle = TextStyle(fontSize: 14, color: kGrey);
 const TextStyle kErrorStyle = TextStyle(color: kError);
 
-const TextStyle kNameStyle = TextStyle(fontSize: 16, fontWeight: FontWeight.bold);
-const TextStyle kSecondaryStyle = TextStyle(fontSize: 14, color: kGrey);
-const TextStyle kErrorStyle = TextStyle(color: kError);
 final BorderRadius kRadius = BorderRadius.circular(8);
 
 ThemeData buildTheme() {
