@@ -1,10 +1,11 @@
 class Appointment {
- const  Appointement ({
+  const Appointment({
     this.id,
     required this.doctorId,
+    required this.doctorName,
     required this.patientName,
     required this.phone,
-     required this.date,
+    required this.date,
     required this.time,
     required this.userEmail,
   });
