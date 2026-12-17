@@ -5,9 +5,9 @@ import 'package:http/http.dart' as http;
 import '../contract/services.dart';
 import '../models/doctor.dart';
 
-const String _doctorsUrl = 'https://jsonplaceholder.typicode.com/users';
+const String _doctorsUrl = 'https://api.npoint.io/d5efefdc4ac87721263d';
 
-class HttpDoctorApi implements Doctor {
+class HttpDoctorApi implements DoctorApi {
   HttpDoctorApi({http.Client? client}) : _client = client ?? http.Client();
 
   final http.Client _client;
