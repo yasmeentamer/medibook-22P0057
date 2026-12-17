@@ -1,5 +1,5 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:path/path.dart';
+import 'package:path/path.dart' as p;
 import '../contract/services.dart';
 import '../models/appointment.dart';
 import '../variant.dart';
